@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🍺 Bière Pas-de-Calais — l'actualité brassicole du 62</title>
+  <meta name="description" content="Toute l'actualité de la bière dans le Pas-de-Calais : brasseries, bars à bières, fêtes et festivals. Mise à jour quotidienne.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍺</text></svg>">
+</head>
+<body>
+  <header>
+    <h1>🍺 Bière Pas-de-Calais</h1>
+    <p class="tagline">L'actualité brassicole du 62 : brasseries, bars, fêtes et festivals.</p>
+    <p class="meta" id="meta">Chargement…</p>
+  </header>
+
+  <nav class="filters" aria-label="Filtres">
+    <div class="chips" id="chips">
+      <button class="chip active" data-category="tout">Tout</button>
+      <button class="chip" data-category="brasserie">🏭 Brasseries</button>
+      <button class="chip" data-category="bar">🍻 Bars</button>
+      <button class="chip" data-category="festival">🎉 Fêtes &amp; festivals</button>
+      <button class="chip" data-category="autre">📰 Autres</button>
+    </div>
+    <input type="search" id="search" placeholder="Rechercher (ville, brasserie…)" aria-label="Rechercher">
+  </nav>
+
+  <main id="articles" aria-live="polite"></main>
+  <p id="empty" class="empty" hidden>Aucun article ne correspond à ces critères.</p>
+
+  <footer>
+    <p>Sources : Google Actualités (presse régionale et nationale). Mise à jour quotidienne automatique.</p>
+    <p><a href="https://github.com/clementreiffers/biere-pas-de-calais">Code source sur GitHub</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

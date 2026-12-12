@@ -1,0 +1,104 @@
+:root {
+  --bg: #1a1207;
+  --surface: #2a1d0c;
+  --surface-hover: #37270f;
+  --text: #f5e9d3;
+  --muted: #c9a86a;
+  --accent: #f2a81d;
+  --accent-dark: #b97a0a;
+  --border: #4a3517;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header {
+  text-align: center;
+  padding: 2.5rem 1rem 1rem;
+  background: linear-gradient(180deg, #3a2708, var(--bg));
+}
+
+header h1 { margin: 0; font-size: 2.2rem; }
+.tagline { color: var(--muted); margin: 0.4rem 0; }
+.meta { color: var(--muted); font-size: 0.85rem; margin: 0.2rem 0 0; }
+
+.filters {
+  max-width: 860px;
+  margin: 1.2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+.chip {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.chip:hover { background: var(--surface-hover); }
+.chip.active { background: var(--accent); color: #1a1207; border-color: var(--accent); font-weight: 600; }
+
+#search {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  min-width: 220px;
+  font-size: 0.95rem;
+}
+
+#search::placeholder { color: var(--muted); }
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 1rem 2rem;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.15s, transform 0.15s;
+}
+
+.card:hover { background: var(--surface-hover); transform: translateY(-1px); }
+.card h2 { margin: 0 0 0.4rem; font-size: 1.05rem; line-height: 1.35; }
+.card .infos { color: var(--muted); font-size: 0.85rem; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+.card .badge { color: var(--accent); font-weight: 600; }
+
+.empty { text-align: center; color: var(--muted); padding: 2rem 1rem; }
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 1.5rem 1rem 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
+footer a { color: var(--accent); }
