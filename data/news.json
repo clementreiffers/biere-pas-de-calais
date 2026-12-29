@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:34:36.869Z",
+  "generatedAt": "2026-12-29T14:32:20.830Z",
   "count": 200,
   "articles": [
     {
@@ -78,6 +78,13 @@
       "source": "La Voix du Nord",
       "date": "2026-11-28T08:00:00.000Z",
       "category": "bar"
+    },
+    {
+      "title": "Brasserie Motte-Cordonnier : un nouveau site pour doubler les volumes",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLWZiMkxhUVFaUEpZNzFVTkRNNEpKSjRxZ1dkVmlEQmE5dW1LanVIZDluY0diQXhHR3J4X3NPU3E5cGhXVEw1dHZDTExyc0pfOHJvOEVVQXdGVDZxMWhDbnNnMjdtbWxtY0F3Q3lOVjZvNW85VGktUVdlOUx5dzdRM0ZiSklNSVM2ZDljSTNjN25tdmlwdjVPS3ctOVdyWXltN3VzNWxsdTg3UQ?oc=5",
+      "source": "La Gazette France",
+      "date": "2026-11-25T08:00:00.000Z",
+      "category": "brasserie"
     },
     {
       "title": "Un concours mondial de bières envisagé en 2027 à Arras : « un événement qualitatif comme les World Beer Awards",
@@ -276,13 +283,6 @@
       "category": "brasserie"
     },
     {
-      "title": "Pas-de-Calais : 10 idées sorties pour ce week-end du 18 au 20 septembre, avec Calogero en concert intimiste, un spa à la bière et un match de foot à ne pas rater",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOFNOM1Q2c0ZRNk5lb0YxOUdxZWJ2bFhkLVAzRnNKaHA3a1FkUXZNTzdROEZCdEZKM25zaE4zV2pBZkx6X3o2SHNDUEFiaXVPM3JiVndwdkExSUZ6ZDl2enh3UjB3a2VKZlBqRWNtejRMd1dzRkk0cVlxOUdnMjZzNVh1VFBMYnVYdlBwRXk2eXc2N1Bld3F0Q1J1cG13T0p3aHk1dUdxeWFJTUw5ZDNJaHVUYldqQUxMNWtlSEJsWUZRRzR1LXc?oc=5",
-      "source": "jds.fr",
-      "date": "2026-09-20T07:00:00.000Z",
-      "category": "festival"
-    },
-    {
       "title": "Les 8 régions françaises où l’on boit le plus de bière : la n°1 dépasse toutes les attentes",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkxWRWRvY0xFbUVyalU5STJiRDJ1MHpfMW9VV0VRRDRoeDdBaE1QbGtkbkFNOURYU0h1TnhYa0tNV0NKOTFwM2FtWXRpZEN5azd6Q2ZhUHJ2TDdmU1RPamd2UmN5cFotSmstaWgxcmNUaWdGRUFvVjNXZnFXdmFzUmxXQXRkckhNMWlPNHktbEZidW5C?oc=5",
       "source": "Le Tribunal du Net",
@@ -304,16 +304,16 @@
       "category": "brasserie"
     },
     {
-      "title": "La brasserie Castelain fête son centenaire à Bénifontaine, avec des visites et des ateliers bière",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDFTMUVoRkVZbDVuM0dTS3ZSLWJ2cTdCNzAtSVNEN3JmcjczdmVnWEdoZDhRZldGTk42N3ZwTDV4VnRoOUc4bmJoTG5nbnhsWVdHbi1CMHM0RldTdWpSMmE1eEEyYmNFNGxDQlVZRlBrOG5QbjVoSzlYbFJkSnpFWmRwNFo3Q21PczVJMUxGek1kblQ0ZVhMUmhFdWRlU3I3blJpZGRJakxNc1d1ZUFqLVNOUVBYbGt5R0lHMlJzXzF1VW42aFdiQjBEeEczdw?oc=5",
-      "source": "Nord Littoral",
+      "title": "La brasserie familiale Castelain fête ses 100 ans !",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVRfZ2hkVEJabWMtZ1JLSncyaWRDdVRIaUV0QmRsVWJGT0dZNUlWdGlULUlNbG9BV3hrTFE0RnlhQkFZSWFVOEV6TUE4U1FYZ1o2X2VIR3pzZkJNYk51Zk1BRWdiaHg3cnV2QnlyVjNhTzAzN0JGT3pCTGNhM1RzZ3llZmhLd0g2ZXdNU0FFb1paZHJWaTVCcnJGaENINlIwNVRGcW9ZdDJsQkdBWk81aEF6ZDB4Z1E4?oc=5",
+      "source": "La Gazette France",
       "date": "2026-09-11T07:00:00.000Z",
       "category": "festival"
     },
     {
-      "title": "La brasserie familiale Castelain fête ses 100 ans !",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVRfZ2hkVEJabWMtZ1JLSncyaWRDdVRIaUV0QmRsVWJGT0dZNUlWdGlULUlNbG9BV3hrTFE0RnlhQkFZSWFVOEV6TUE4U1FYZ1o2X2VIR3pzZkJNYk51Zk1BRWdiaHg3cnV2QnlyVjNhTzAzN0JGT3pCTGNhM1RzZ3llZmhLd0g2ZXdNU0FFb1paZHJWaTVCcnJGaENINlIwNVRGcW9ZdDJsQkdBWk81aEF6ZDB4Z1E4?oc=5",
-      "source": "La Gazette France",
+      "title": "La brasserie Castelain fête son centenaire à Bénifontaine, avec des visites et des ateliers bière",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONDFTMUVoRkVZbDVuM0dTS3ZSLWJ2cTdCNzAtSVNEN3JmcjczdmVnWEdoZDhRZldGTk42N3ZwTDV4VnRoOUc4bmJoTG5nbnhsWVdHbi1CMHM0RldTdWpSMmE1eEEyYmNFNGxDQlVZRlBrOG5QbjVoSzlYbFJkSnpFWmRwNFo3Q21PczVJMUxGek1kblQ0ZVhMUmhFdWRlU3I3blJpZGRJakxNc1d1ZUFqLVNOUVBYbGt5R0lHMlJzXzF1VW42aFdiQjBEeEczdw?oc=5",
+      "source": "Nord Littoral",
       "date": "2026-09-11T07:00:00.000Z",
       "category": "festival"
     },
@@ -423,10 +423,24 @@
       "category": "brasserie"
     },
     {
+      "title": "Nort-Leulinghem : la Brasserie du Blanc-Mont nous ouvre ses portes",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1NNazczN3hGOGw2MDFOOUhIaXYyeDljeVJGM3VrQ01VT3BBQ1F0QWpSZXBHV3pCOGVtNFdJR0xzUWRnaGJzX1VCWXFLRjNVSnNxRUZnOGpvS2pYdVRtN0E2WWxRVUtVTUxfd1pZM1gxa0hpR2dWbVJlYUFVTG1YeUN2dFJVTjR0cmdKTGVTNXpmQ3lMOU5OR3FEeGY4aUlTWW4xZVBPY1p3RUZlQVZZZGJ1Z0JUdWRjUUE?oc=5",
+      "source": "Nord Littoral",
+      "date": "2026-08-14T07:00:00.000Z",
+      "category": "brasserie"
+    },
+    {
       "title": "Arras : sous les pavés, la bière !",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hZF9SX3d4N0YwQVlCenl0Q0ZReFpZVVg0RE5iUDMzYlVjNzZSVzJEWHQwY3BwTURFd2lOV2ZNbWttamNCSGxLbGIyQXVLMmp1VnY4VEFFWkVCOGcxemE4LXlXMmUzRHRKLWc?oc=5",
       "source": "L'Observateur.fr",
       "date": "2026-08-14T07:00:00.000Z",
+      "category": "autre"
+    },
+    {
+      "title": "Découvrez cinq bières aux goûts originaux, brassées dans l’Audomarois",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDdkSUxibTZoa2ZuSTNhSUdvc1Z3VmFCQUZTTXRNa2FGT083YlZqcEVvRDZPM0NGTjZTLS1MN0IzR3RWcGQyUUp1SHU3ZHZYckVXYkRONXJLUmIxUE1Gc19td1o2cVk4dWxTbnFSWGxUd2VOZi1LZTM2eXUwM1Y0UHNGZDFKUFpFbkZkdXh0bEx0aU5pR0ZySWRLRTNmMGJfVHZSUUtLNTRNVzQ2M2pSYS15b2xJVTFHTXk1ZWNKbw?oc=5",
+      "source": "Nord Littoral",
+      "date": "2026-08-07T07:00:00.000Z",
       "category": "autre"
     },
     {
@@ -435,13 +449,6 @@
       "source": "Nord Littoral",
       "date": "2026-08-07T07:00:00.000Z",
       "category": "brasserie"
-    },
-    {
-      "title": "Découvrez cinq bières aux goûts originaux, brassées dans l’Audomarois",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcDdkSUxibTZoa2ZuSTNhSUdvc1Z3VmFCQUZTTXRNa2FGT083YlZqcEVvRDZPM0NGTjZTLS1MN0IzR3RWcGQyUUp1SHU3ZHZYckVXYkRONXJLUmIxUE1Gc19td1o2cVk4dWxTbnFSWGxUd2VOZi1LZTM2eXUwM1Y0UHNGZDFKUFpFbkZkdXh0bEx0aU5pR0ZySWRLRTNmMGJfVHZSUUtLNTRNVzQ2M2pSYS15b2xJVTFHTXk1ZWNKbw?oc=5",
-      "source": "Nord Littoral",
-      "date": "2026-08-07T07:00:00.000Z",
-      "category": "autre"
     },
     {
       "title": "Journée internationale de la bière : les 9 étapes cruciales pour fabriquer une bière",
@@ -602,6 +609,13 @@
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGdSTnhUS2Y5VVB1b2x2WUh4dGs3ZWR6T2ZqMWl3SFZqMVc3cDZWenVDZDF5MXZnNFJSUFpUalFmM25BZ1AtNGlWQ1V6VnlZblFTeU5UZFRXODNGMVYxWUx1aXlEQ1ZTMFR3Z29QQm1uWV84em10WHFwOVFEUVBZaXFEWFBjTHVseGZNQkd2LUlhX3ZFZVRUX2I4aDVNSEp5a05laHVvUnF0eGFDVXI1bzROc1VCb242OWQybHotUnVfYVozb2k5NW5VenlONmhCeWV3SVBjdkZONkRRSzJhTmRTTnpCSzhLSWc?oc=5",
       "source": "Actu.fr",
       "date": "2026-05-20T07:00:00.000Z",
+      "category": "festival"
+    },
+    {
+      "title": "Grandes Fêtes de Lens : Jérémy Frérot, Collectif Métissé, fête de la bière… le programme dévoilé !",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVTRqalNlY1lmbW85bnVJcmhocy1BcjJseWNpUFZKVTZmOVJKSFJISXUzTHp6OVFJa0lOZXdIcDNjQjR6UkhXaks5ajVvT1BJbW1jXzgyZXQ3SzlxaVRnWENOTkRvX3k4ejREbktEN1M2SGFPcHhOc3c2M0trOVNrcmxUVXpyMXpWQkZlWnhfR3MwVWdsVUVtYkE4QlA2aGllN0pNeWdRck85UGJvLTZhZmZrYnpNYXM3LUh5XzVHRlBTSUdsRGV5N2l4ZFV5R1k?oc=5",
+      "source": "HorizonActu.fr",
+      "date": "2026-05-19T07:00:00.000Z",
       "category": "festival"
     },
     {
@@ -801,13 +815,6 @@
       "category": "bar"
     },
     {
-      "title": "Avec 45 médailles, les bières nordistes gardent la première place du podium du concours général agricole",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTThnYVJ3em1PZ3VCUWI5LVNqd3Q4RXZvdzkyMmIzNDJRSDhqT1dPdV9YdnkzZVhUX05QbThDTUxBb0dLeFVnVlVVRFRIYnpqYkdad056MV9nMEgtTzdSWGI2MTZpWHh0MWRCRnZCbWZyYnFlUmFQN3pSeFhRQmZQUVE3SWxKbEJWbjhqNTUyZjZMNWxFSFVacUhtbG1rbUZpSGM2d25Cdk1VYlF5YnRSZ1dyMGdmclo3S0hfVTR5bEJ0X05rRm5DUWhtY2dGbWlj?oc=5",
-      "source": "La Voix du Nord",
-      "date": "2026-02-26T08:00:00.000Z",
-      "category": "autre"
-    },
-    {
       "title": "Voici les 17 bières du Pas-de-Calais médaillées au Salon de l’agriculture 2026",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNenRPbUhpTHhKQ0g2SndqZV95bUdkVjd3a29YZE5qYmU0RFI1REVMUDNUNXdlUnk1b2NjRXRPc3ZRV2RjbFBMdXYzbG12eWE5eTl3YkFmREdDQ0tJM2FZQ0xPOW5SR3BLOWpwUy1wM1N4ckNoeHd2d0lmYVQwRWdKcmNqdDdUNFFQdFBPS3JLMzZkOEd4c1BiU2NUWXd0dXg1b1dCVmZua1BRNE5SaDNpajNZSTJMQQ?oc=5",
       "source": "Actu.fr",
@@ -941,24 +948,10 @@
       "category": "autre"
     },
     {
-      "title": "Une première dans la région : un spa \"à la bière\", Le Barley's Beer Spa à Béthune",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNEgxZGdZYWhNMkNnMEFGdkhnWFBUNGh0UEdXT1hWS3NKa3lmS2Q0bGh3bGp2aWVXakdDblNoWVdwOUpvUVBIbU9mTmE3SENBYWNUWXlTM0pFTnVjaXRHbWNEVUpudU1pZC01WkhQY3BiSXpTZWs1MHZpaVRqOEg5TUhsWW5QdXFydnd3NHRBV1V4QnFHbTVFOWIwYmp3OW51TnJCZGp5elA3THU5ejRIX3V0OTdySjhoT3laUmRmV0t3TkZmdjZ3TkxtTQ?oc=5",
-      "source": "ici.fr",
-      "date": "2025-12-15T08:00:00.000Z",
-      "category": "autre"
-    },
-    {
       "title": "Calais : la microbrasserie Bon Vent va fermer ses portes",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQW54YmstUjUyMV9ya0tURnJHcUdaVEd6NzJQSXlyVzFrUGVnaHJycWhNTVJIZW5tMzFXZXVSQTA0VU5HcTRDTDRxZHR5dkVGWG5wN2l4TE4zMFpiQUU3bDVnQ0dUaVdiT0tTUUJzSmdZNkgzeUt5bFQ0TDltU0JWWHVpUkdDaTFXZG5yVTJnZkJDbkE3Vi1HZXJtV2c1N0xzbkxDa1gzeHE4clBF?oc=5",
       "source": "Nord Littoral",
       "date": "2025-12-10T08:00:00.000Z",
-      "category": "brasserie"
-    },
-    {
-      "title": "Près de Lille, cette brasserie réputée organise une grande vente d'usine avec des bières à prix cassés",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMDkzNjM4bkdxV3c4YWl5NTVqVDNHNndYaDdaMC1yTzdHV2hSSkN3X0E0NXdBekE0T0ZueHhPZElkbm5CVlFWZFR4QzZMYWRscGc0Y3RYdlNmVVJvV1h6c21taU91UU5oNHgyNENUeHY5RHY2Wk9COGtNbUNFc2JiWEVUejdLZE5CZEFiZFdBVlFZUmNGU3ZBclhNbTZwWXE5aEExVzZtdFgzU291cjZOa3hYWXN6eWQ5YUJZalgydzFaMHFJaUIyaXpXZjlEQmlrVDJqZFBLZWQzYWpNeEdVNTQ1dFN0dVNaQ0I3OUt0cw?oc=5",
-      "source": "Actu.fr",
-      "date": "2025-12-08T08:00:00.000Z",
       "category": "brasserie"
     },
     {
@@ -1001,13 +994,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNRWxNQ2w3cUdLSVBMN2NhTmJjNVdUYmpjalBycXk4TUtTaTJSYTNfNDJtZVpaUlpvcXJyQ1dibHBCVkxxbTkyMktqWGtWbDdvYnkyeHNCeHhxTkdRbTQzVFA1UjMtMkxvMkhQWE9QVTV6UkdGUzBSdmtfcVBTR1JjcUk4ZVM3Q2VCZkxBbFhjd2FUY2lua2NxOTBpMFdNa1ZIa3lWSEhSdENGV3lpT0Nzdzh2R0lzemRkSHgtcmhmYXFKcXVLbWRHZ1c5VEEyMmV5dDFJcC1UZ1R1QW96aWtJZFpTMVp6VkNzTDl2UTBZeVVQSFIyRm1WSm1KbEZFVXRSamI0YWE3YWgzdUlfN0hPNVY5U3hReDlXTnpmek1FdS1uQXZtRV9WdEhmOA?oc=5",
       "source": "France 3 Régions",
       "date": "2025-10-08T07:00:00.000Z",
-      "category": "brasserie"
-    },
-    {
-      "title": "Libérez l’écriture avec Marie Debray à Calais : des ateliers ouverts à tous à la microbrasserie Bon Vent",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODVOUS1QZThBbndwNmVoeGpTdnV1WEVMMTN3QlJ3SGhEM25ySVBWdmpycGtOemRuRjZhRnhqdWdnX2IxMDRKOUlsV1pqWE91ZHg1WlJHdVpuTWlOR2hmbFAyc01VTWJkX05hQXhsU2RSVTF5OXhPaXpXUWtIcUx2SUFLbDRKelVDQkliMTlzZm11OG54aE1JbzltQVlQcF9ab1pjLVh1SGxXanFORV92bk16NnFrbHNZRmZUQy1yT2dSUkJk?oc=5",
-      "source": "Nord Littoral",
-      "date": "2025-09-27T07:00:00.000Z",
       "category": "brasserie"
     },
     {
@@ -1151,6 +1137,13 @@
       "category": "autre"
     },
     {
+      "title": "Dry january : notre sélection de bières sans alcool artisanales du Nord",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMTVSNzNFMEtDdDE1dWdZUGZQQzBXdE8ybHJ6WFNrM0hKQ0x5WW52VzBJbnN3a0sycE10SDVIOU5jYzE3SDNKY3Q1STJhLUFuYXZkcE9KaEZVVHVVZkw0YmRxVlY3d0YxM3BOZGNKdTBxQ25GVHI1MVQ1c2R2YmxGUnhCMm1RZmNDM0xLOWhNQWFxX0tRbkpESDllUi1rWEpvVEkxU2JzcjNrRmVPbDRVTERfU1QzRExBb2w3bkN2SFphQQ?oc=5",
+      "source": "La Voix du Nord",
+      "date": "2025-01-10T08:00:00.000Z",
+      "category": "autre"
+    },
+    {
       "title": "Feuquières-en-Vimeu : Mehdi Maison, de la métallurgie à la micro-brasserie artisanale",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQzl2QkZaT1A3R2d4VnEzbS1Nbl9HbWl0VzdCY21zcmJsX2wyWi1CSE9CV1hRczdHWEdLZEhUME1kX2tLNjNXVjhmeGUxN3NJdHFLU01qYjJxV3RlTFhfQmpTSkpIUGoydVJVRWdfNUhTeDcyaG1YZDVfSTNlSHZPVm1XRkRkZjQwX0hnd3o5RXlwVDNpUmNWMThxSlJzckg4TDlJSkhqZm1JRnAzZ2o0dVB0U1pfN2Z5UmN3bnJyU1AzZ09yT0N2SklFelU2UnZGZlpjUjBGazdyaVMzS1RoWmI3a25jRkp4REE?oc=5",
       "source": "Actu.fr",
@@ -1200,13 +1193,6 @@
       "category": "brasserie"
     },
     {
-      "title": "Défilé des géants, concerts... Ce qui vous attend pour la fête de la bière à Saint-Omer ce week-end",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeTBhWUlQamhnT1VUS2VreGh6V1Izbm5tMGltQkZUdE5ESXlnUTBONkVtN0FEOGpUUzN4ODJTMUp6WDdzZ3hvRndTd1EzX0xYbFRCNVQ5RVZEY1h2OExkOFhGYy02MnB1ZGNmWTNqWjJkSWJNbDFsemlsbnluMGRIaTZFbGZ2eDI3YUNJRHZUdVNGclpHM0V2ZTUwVHZlZXdiMlhjZXlQY1JvVTRnb3phZE9xeTExbzlYZTlMajRIMU5DcE9rMC14NWVMaDE0Tk5NMlBCVVlQZVlYcjZjY2tVSVNLd0VKUjZqeHp4WHJWSQ?oc=5",
-      "source": "Actu.fr",
-      "date": "2024-09-06T07:00:00.000Z",
-      "category": "festival"
-    },
-    {
       "title": "Un premier Festival de la bière à Bonningues-lès-Calais.",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRYMmp0UkhwMC1wZjZOREdPMGZnd1NxdWs2Yll6ajhOY0ZCaVBaSEtSNTNkRUl2VUtYd0R5SHMwWU4tdjhZajF3aG1SR2VEQjlrRFdUR214LXhrZmM5cUJfb0xFSWZwR3V2M1NFclk1LVRBN1djWkgzNzRrRWp2QURsRzZHNVhRazNKY19nUFdQMUI0QUZNMHAyMEzSAZcBQVVfeXFMUHJBbXQ2S3ZQQjBkVEN1MWpjTTJQb1BqN19FWFJXdGRrc2Rrd0hEWmxRRXkxVmFWTFlQMjlJTE1Qc1Npa0dFZEdQV2pLQVoxSklpWHlDQl9BM25UckNrZmNFZWlJekJFc3VKQ2VUcVlsY3JzNlFtLVNIU3RQVGx2TWY2SHB1UmVwY2lpVXlhV25Ba3FlZDZuRQ?oc=5",
       "source": "radio6.fr",
@@ -1221,11 +1207,18 @@
       "category": "brasserie"
     },
     {
-      "title": "À Wormhout, une nouvelle microbrasserie voit le jour",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV205cGtpaUEweVlUdFJ3cUlydGpQN2ZXS3gtQjZTQi0yVm55QnQxdTRwdnhIYXNQdmdhSWtzNjdKS1VIYzRVZTkyd0F0SENqTzdWSVR2N3M1anh6VUM3T0d3Rm5uX0txMTJkREd5b3RVLWpycnZuVENfLXdSSTB4RzF1VEtPOUczM2JKRDRqNTllZEpCN05pRFZIYmc3UkNxWDFCZ0JR?oc=5",
+      "title": "Bonningues-lès-Calais lance sa première fête de la bière : le Fesch’ti Bière",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDFTNV9DcmVqUDdkanlKYVdqOEFrbFZ1eU9rRVg5b1FZQ05za3VUaFNYcnZCNWVmb3F2UzlsX200amlXQkdYWVl5a3FoazJVR05aMGxsTDlDUUM2WjlEMVNVTmxiMDJYd2xpR0NWSHJTNlZIYVlUYlZIdWNMaWEyVXAtdk8wYzJ5cmJPVlY2Wm1nODFCNkN0X3NWNVZlcjBpOU5QWVNMNjM5ZldiSXNuLTcwN0xCVHRycDBXYXVCY0xCLWsyV3Jj?oc=5",
       "source": "Nord Littoral",
-      "date": "2024-08-01T07:00:00.000Z",
-      "category": "brasserie"
+      "date": "2024-08-16T07:00:00.000Z",
+      "category": "festival"
+    },
+    {
+      "title": "Ils rallient l’Angleterre au Cotentin en kitesurf avec 30 kg de pain… pour fabriquer de la bière !",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWlM0MnBYUWpzLXhzdnJCRmkwNk5mSTl5U1QwREQ5NkJEUlhIMi1TU21XOWtyM2hXelFCTFhTSzhoekVXcFhRWDE0eGIybVoyVUw4dmVUQlY2b2FZV3J1SzJmTy1PVmV6M1RzMHU5R01pbmh4OTJwM05sMFhWUmVubmstbnVxc0RWOUhublFRUWQtSkFYWG1qZVBXZk0yNUh3SURXZlV4QS1KMmI2YjhZbXkyRHRrak1JM3plbjFnTjV3dlJmWGp2VXNIUV9fcWtBSDU5dHdwRGNXQzNVZ1RoS3dlWQ?oc=5",
+      "source": "Actu.fr",
+      "date": "2024-07-15T07:00:00.000Z",
+      "category": "autre"
     },
     {
       "title": "Brasseries Kronenbourg rentre au capital de la Brasserie du Pays Flamand",
@@ -1298,6 +1291,13 @@
       "category": "autre"
     },
     {
+      "title": "Craft beer : 10 infos à ne pas rater autour de la bière artisanale",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1Ntbk9hQkpKdnI5UXY3Zms4c3VBSDRVSFFBNklLSC1EcnFXeGxtRVk1WDVoY0o1V25mVnhyWkhnTGFtYnN2SWgxejU0aV9sVUNuY1R1dktnSEhtNms1RndoVVZUcUE4TnNyT0VLV3BpTzlLVllrdWhsaU9rNVdrTjNhNVR0LUZzU3lSa0JwWUZoNHc?oc=5",
+      "source": "Business & Marchés",
+      "date": "2024-03-25T07:00:00.000Z",
+      "category": "autre"
+    },
+    {
       "title": "Saint-Rémy-du-Nord : une bière pour la baraque à frites « Chez Nono »",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWgycjU0SDFTZVJMUVBMUWlEbDUzb3lPLTR3UGk2X1VCd2ZPU05yMEp0ZEtlek9uN1R3MmgtYy1ieTk4MDc2TlNKS2xheE0tNTBaN1Y2RlZnNXdaWVZOZndNOXBKS2xRTFlCMDMwUGY5eHg4S2E0M2ZRVWUwVkF3QUxFRnNMRVVrZ2xza3prQQ?oc=5",
       "source": "CANAL FM",
@@ -1305,16 +1305,16 @@
       "category": "autre"
     },
     {
-      "title": "Fleurey-sur-Ouche. Une microbrasserie créée sur la commune",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWpqVzc0YlAtMlVmel9ZOWVVcU1MMmh4Nm81WWpZMWNSRGY0ZW9iUms2YXFsZWlZRUdxVUhmdGtob05CcklGT2NTb0JUdWJydUVuVDAyUmNnakRhbnFzWXhtMkprZ1NGaUgzNnVhSnZ0TFQ1bHlGSFV4WUt2U1YzZlVtaWtZTE5CeXVNcV9n?oc=5",
-      "source": "Le Bien Public",
+      "title": "Près de Lens, la brasserie Castelain innove et dévoile sa nouvelle bière !",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk5mTFBoamwzWDNrb3lxSmhYU0o4Z2lTMzluUFBpbnJxZDBKVzgzQkNadmt1Ym1fcXpTd1V4ekxqR1h3Y2xfc1JVOXRqOVB2MUF6NFZoY1oxQnlRdGhFSWJLeFhvTS1MWUxDY2I3amlqYWFIVmhTenRqQ1VJOGpRZUtRb2I1d3N3cnNQREl6T2pmQ2d3ODFiU1dvM3RQamViblFYUERmcHZhRDJCZE9WQmJaVUktVFE3cHlFLVg2eTFuUVVDRVJEZjdDTFl1WHhkUUE?oc=5",
+      "source": "Actu.fr",
       "date": "2024-03-14T07:00:00.000Z",
       "category": "brasserie"
     },
     {
-      "title": "Près de Lens, la brasserie Castelain innove et dévoile sa nouvelle bière !",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk5mTFBoamwzWDNrb3lxSmhYU0o4Z2lTMzluUFBpbnJxZDBKVzgzQkNadmt1Ym1fcXpTd1V4ekxqR1h3Y2xfc1JVOXRqOVB2MUF6NFZoY1oxQnlRdGhFSWJLeFhvTS1MWUxDY2I3amlqYWFIVmhTenRqQ1VJOGpRZUtRb2I1d3N3cnNQREl6T2pmQ2d3ODFiU1dvM3RQamViblFYUERmcHZhRDJCZE9WQmJaVUktVFE3cHlFLVg2eTFuUVVDRVJEZjdDTFl1WHhkUUE?oc=5",
-      "source": "Actu.fr",
+      "title": "Fleurey-sur-Ouche. Une microbrasserie créée sur la commune",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWpqVzc0YlAtMlVmel9ZOWVVcU1MMmh4Nm81WWpZMWNSRGY0ZW9iUms2YXFsZWlZRUdxVUhmdGtob05CcklGT2NTb0JUdWJydUVuVDAyUmNnakRhbnFzWXhtMkprZ1NGaUgzNnVhSnZ0TFQ1bHlGSFV4WUt2U1YzZlVtaWtZTE5CeXVNcV9n?oc=5",
+      "source": "Le Bien Public",
       "date": "2024-03-14T07:00:00.000Z",
       "category": "brasserie"
     },
